@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Generated userscript bundles
+dist/
+
+# Test and tool output
+coverage/
+.vitest/
+*.lcov
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Exported training data may contain personal observations
+*.csv
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

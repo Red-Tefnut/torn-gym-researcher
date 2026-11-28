@@ -1,0 +1,21 @@
+{
+  "name": "gymtracker",
+  "version": "1.0.0",
+  "description": "A Torn Gym Train Stack Analysis Module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "build-minify": "tsc --noEmit && node build.mjs --minify",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "torn"
+  ],
+  "author": "Dianus",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
